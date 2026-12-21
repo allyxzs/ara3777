@@ -1,0 +1,33 @@
+{
+ "n": 3777,
+ "name": "Deadlines & Countdowns Clock & Angle Calculator",
+ "function": "works clock math for countdown spans: decimal hour, hour- and minute-hand angles and the UTC hour from your own offset (no live clock)",
+ "palette": "#f97316",
+ "layout": "pilltop",
+ "port": 37770,
+ "defaults": [
+  9.0,
+  30.0,
+  -3.0,
+  0.0
+ ],
+ "result": [
+  9.5,
+  285.0,
+  180.0,
+  12.5
+ ],
+ "inputs": [
+  "Hour (0-23, fixed demo: 9)",
+  "Minutes (0-59)",
+  "UTC offset (hours, east +)",
+  "Offset minutes"
+ ],
+ "outputs": [
+  "Decimal hour",
+  "Hour-hand angle (deg)",
+  "Minute-hand angle (deg)",
+  "UTC decimal hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 #f9731682 16 90 38 90 62 L98 84 H22 L30 62 #f9731630 38 38 16 60 16Z\" fill=\"#f97316\"/><circle cx=\"60\" cy=\"98\" r=\"9\" fill=\"#f97316\"/></svg>"
+}
