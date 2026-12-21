@@ -1,0 +1,10 @@
+name: ara3777
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Deadlines & Countdowns Clock & Angle Calculator — works clock math for countdown spans: decimal hour, hour- and minute-hand angles and the UTC hour from your own offset (no live clock) (ARA 3777, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3777:
+    main: src/main.cr
